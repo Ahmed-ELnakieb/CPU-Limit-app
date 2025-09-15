@@ -1,0 +1,5 @@
+psutil==5.9.5
+matplotlib==3.8.2
+numpy==1.25.2
+Pillow==10.1.0
+wmi==1.5.1

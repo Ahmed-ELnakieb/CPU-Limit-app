@@ -1,0 +1,63 @@
+{
+    "app_info": {
+        "name": "PUBG Performance Optimizer",
+        "version": "3.0",
+        "edition": "Gaming Edition",
+        "developer": "Ahmed Elnakieb",
+        "email": "ahmedrmohamed2017@gmail.com",
+        "github": "https://github.com/Ahmed-ELnakieb"
+    },
+    "settings": {
+        "default_cpu_limit": 75,
+        "default_update_interval": 0.8,
+        "default_temp_threshold": 75,
+        "theme": "gaming_dark",
+        "enable_gpu_monitoring": true,
+        "enable_temp_alerts": true,
+        "auto_cleanup_temp_files": true,
+        "pubg_mode_enabled": true,
+        "auto_game_boost": false,
+        "close_background_on_game_start": true
+    },
+    "gpu_settings": {
+        "nvidia_smi_timeout": 8,
+        "enable_gpu_simulation": true,
+        "simulation_variance": 3,
+        "target_fps": 144,
+        "enable_fps_estimation": true
+    },
+    "pubg_settings": {
+        "auto_detect_pubg": true,
+        "auto_optimize_on_start": true,
+        "priority_boost": true,
+        "background_app_killer": true,
+        "network_optimization": true,
+        "cache_cleanup": true,
+        "performance_monitoring": true,
+        "fps_target": 144,
+        "competitive_mode": false
+    },
+    "optimization_presets": {
+        "competitive": {
+            "name": "Competitive (Max FPS)",
+            "cpu_priority": "high",
+            "background_apps": "close_all",
+            "graphics_hint": "very_low",
+            "network_optimize": true
+        },
+        "balanced": {
+            "name": "Balanced",
+            "cpu_priority": "above_normal",
+            "background_apps": "close_heavy",
+            "graphics_hint": "medium",
+            "network_optimize": true
+        },
+        "quality": {
+            "name": "Quality (Max Graphics)",
+            "cpu_priority": "normal",
+            "background_apps": "close_minimal",
+            "graphics_hint": "high",
+            "network_optimize": false
+        }
+    }
+}
